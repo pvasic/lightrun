@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lightrun — бесплатный информационный ресурс о здоровом образе жизни. Правильное питание, физическая нагрузка, осознанность и здоровые отношения.">
+  <meta name="keywords" content="здоровый образ жизни, правильное питание, медитация, осознанность, физическая нагрузка, дзен, йога, саморазвитие">
+  <meta name="author" content="Lightrun">
+  <meta property="og:title" content="Lightrun — Гармония тела и разума">
+  <meta property="og:description" content="Практические знания о здоровом образе жизни без регистрации и барьеров">
+  <meta property="og:type" content="website">
+  <title>Lightrun — Гармония тела и разума</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">
+        <span class="header__logo-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+            <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2z"/>
+            <path d="M8 12c0-2 1.5-4 4-4s4 2 4 4-1.5 4-4 4-4-2-4-4z"/>
+          </svg>
+        </span>
+        Lightrun
+      </a>
+      <nav class="header__nav">
+        <a href="nutrition.html">Питание</a>
+        <a href="fitness.html">Активность</a>
+        <a href="philosophy.html">Осознанность</a>
+        <a href="relationships.html">Отношения</a>
+      </nav>
+      <button class="header__burger" aria-label="Меню">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero__content">
+      <div class="hero__badge">🌿 Бесплатно. Без регистрации. Для вас.</div>
+      <h1 class="hero__title">Гармония тела, разума и отношений</h1>
+      <p class="hero__subtitle">
+        Практические знания о здоровом питании, осознанной физической активности, внутренней гармонии и выстраивании здоровых отношений — всё в одном месте, без барьеров и ограничений.
+      </p>
+      <div class="hero__actions">
+        <a href="#sections" class="btn btn--primary">Начать изучение →</a>
+        <a href="philosophy.html" class="btn btn--secondary">Узнать об осознанности</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="section">
+    <div class="container">
+      <div class="stats fade-in">
+        <div class="stat">
+          <div class="stat__number">4</div>
+          <div class="stat__label">Ключевых направления</div>
+        </div>
+        <div class="stat">
+          <div class="stat__number">50+</div>
+          <div class="stat__label">Практических рекомендаций</div>
+        </div>
+        <div class="stat">
+          <div class="stat__number">100%</div>
+          <div class="stat__label">Бесплатный контент</div>
+        </div>
+        <div class="stat">
+          <div class="stat__number">0</div>
+          <div class="stat__label">Регистрация не нужна</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sections Overview -->
+  <section class="section section--alt" id="sections">
+    <div class="container">
+      <div class="text-center fade-in">
+        <h2>Четыре столпа здоровой жизни</h2>
+        <p style="max-width: 700px; margin: 1rem auto; color: var(--color-text-light); font-size: 1.1rem;">
+          Каждая область взаимосвязана. Улучшая одну, вы укрепляете все остальные.
+        </p>
+      </div>
+
+      <div class="cards-grid">
+        <!-- Nutrition Card -->
+        <div class="card fade-in">
+          <div class="card__icon card__icon--green">🥗</div>
+          <h3 class="card__title">Правильное питание</h3>
+          <p class="card__text">
+            Сбалансированный рацион, нутриенты, осознанное питание, планирование меню и научно обоснованные рекомендации для вашего здоровья.
+          </p>
+          <a href="nutrition.html" class="card__link">Подробнее →</a>
+        </div>
+
+        <!-- Fitness Card -->
+        <div class="card fade-in">
+          <div class="card__icon card__icon--blue">🏃</div>
+          <h3 class="card__title">Физическая активность</h3>
+          <p class="card__text">
+            Рекомендации ВОЗ, программы тренировок, йога, дыхание, восстановление и интеграция движения в повседневную жизнь.
+          </p>
+          <a href="fitness.html" class="card__link">Подробнее →</a>
+        </div>
+
+        <!-- Philosophy Card -->
+        <div class="card fade-in">
+          <div class="card__icon card__icon--lavender">🧘</div>
+          <h3 class="card__title">Осознанность и Дзен</h3>
+          <p class="card__text">
+            Медитация, управление стрессом, философия присутствия, принятие и практики осознанности для повседневной жизни.
+          </p>
+          <a href="philosophy.html" class="card__link">Подробнее →</a>
+        </div>
+
+        <!-- Relationships Card -->
+        <div class="card fade-in">
+          <div class="card__icon card__icon--sand">💛</div>
+          <h3 class="card__title">Отношения</h3>
+          <p class="card__text">
+            Эмоциональный интеллект, самопознание, эмпатия, здоровые границы, коммуникация и баланс в отношениях с собой и другими.
+          </p>
+          <a href="relationships.html" class="card__link">Подробнее →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quote -->
+  <section class="section">
+    <div class="container">
+      <div class="quote fade-in">
+        <p class="quote__text">
+          «Здоровье — это не просто отсутствие болезни, а состояние полного физического, душевного и социального благополучия.»
+        </p>
+        <span class="quote__author">— Устав Всемирной организации здравоохранения</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Key Principles -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="text-center fade-in">
+        <h2>Наши принципы</h2>
+        <p style="max-width: 600px; margin: 1rem auto; color: var(--color-text-light);">
+          Мы верим, что качественная информация о здоровье должна быть доступна каждому
+        </p>
+      </div>
+
+      <div class="cards-grid">
+        <div class="card fade-in">
+          <div class="card__icon card__icon--green">🔬</div>
+          <h3 class="card__title">Научная обоснованность</h3>
+          <p class="card__text">
+            Вся информация основана на современных исследованиях и рекомендациях ВОЗ, без псевдонауки и маркетинговых мифов.
+          </p>
+        </div>
+
+        <div class="card fade-in">
+          <div class="card__icon card__icon--blue">🎯</div>
+          <h3 class="card__title">Практичность</h3>
+          <p class="card__text">
+            Каждый материал содержит конкретные шаги, которые можно применить уже сегодня. Никакой «воды» — только действие.
+          </p>
+        </div>
+
+        <div class="card fade-in">
+          <div class="card__icon card__icon--sand">🌱</div>
+          <h3 class="card__title">Доступность</h3>
+          <p class="card__text">
+            Весь контент бесплатен и открыт. Без регистрации, подписок и скрытых платежей. Знания должны быть свободными.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Start -->
+  <section class="section">
+    <div class="container">
+      <div class="fade-in">
+        <h2 class="text-center">С чего начать?</h2>
+        <p class="text-center" style="color: var(--color-text-light); max-width: 600px; margin: 1rem auto 3rem;">
+          Небольшие шаги приводят к большим переменам. Выберите одно направление и начните прямо сейчас.
+        </p>
+      </div>
+
+      <div class="practice-grid">
+        <div class="practice-card fade-in">
+          <div class="practice-card__step">Шаг 1</div>
+          <h4 class="practice-card__title">Добавьте овощи к каждому приёму пищи</h4>
+          <p class="practice-card__desc">
+            Начните с простого: добавьте хотя бы одну порцию овощей к завтраку, обеду и ужину. Клетчатка, витамины и минералы — фундамент здоровья.
+          </p>
+        </div>
+
+        <div class="practice-card fade-in">
+          <div class="practice-card__step">Шаг 2</div>
+          <h4 class="practice-card__title">30 минут движения в день</h4>
+          <p class="practice-card__desc">
+            Быстрая ходьба, йога или простая растяжка — выберите то, что вам нравится. ВОЗ рекомендует 150 минут умеренной активности в неделю.
+          </p>
+        </div>
+
+        <div class="practice-card fade-in">
+          <div class="practice-card__step">Шаг 3</div>
+          <h4 class="practice-card__title">5 минут тишины утром</h4>
+          <p class="practice-card__desc">
+            Посвятите первые 5 минут после пробуждения осознанному дыханию. Это задаст тон всему дню и снизит уровень стресса.
+          </p>
+        </div>
+
+        <div class="practice-card fade-in">
+          <div class="practice-card__step">Шаг 4</div>
+          <h4 class="practice-card__title">Благодарность перед сном</h4>
+          <p class="practice-card__desc">
+            Вспомните 3 вещи, за которые вы благодарны сегодня. Эта простая практика укрепляет позитивное мышление и улучшает качество сна.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="fade-in">
+        <h2 class="text-center mb-3">Частые вопросы</h2>
+
+        <div class="accordion" style="max-width: 800px; margin: 0 auto;">
+          <div class="accordion__item">
+            <div class="accordion__header">Нужна ли регистрация для доступа к материалам?</div>
+            <div class="accordion__content">
+              <p>Нет. Весь контент на Lightrun полностью бесплатен и доступен без регистрации. Мы верим, что знания о здоровье должны быть открыты для всех.</p>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <div class="accordion__header">Насколько научна информация на сайте?</div>
+            <div class="accordion__content">
+              <p>Все материалы основаны на рекомендациях ВОЗ, современных исследованиях в области нутрициологии, спортивной медицины и психологии. Мы не публикуем псевдонаучные данные.</p>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <div class="accordion__header">Заменяет ли сайт консультацию врача?</div>
+            <div class="accordion__content">
+              <p>Нет. Lightrun — информационный ресурс, а не замена профессиональной медицинской помощи. При наличии заболеваний обязательно консультируйтесь с врачом.</p>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <div class="accordion__header">Связана ли «осознанность» с религией?</div>
+            <div class="accordion__content">
+              <p>Нет. Мы рассматриваем практики осознанности и элементы философии дзен как научно обоснованные инструменты для управления стрессом и улучшения качества жизни, без религиозного контекста.</p>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <div class="accordion__header">Как часто обновляется контент?</div>
+            <div class="accordion__content">
+              <p>Мы регулярно добавляем новые материалы, обновляем существующие статьи и следим за актуальностью научных данных. Следите за обновлениями!</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section">
+    <div class="container text-center fade-in">
+      <h2>Начните свой путь к гармонии</h2>
+      <p style="max-width: 600px; margin: 1rem auto 2rem; color: var(--color-text-light); font-size: 1.1rem;">
+        Выберите раздел, который вас интересует больше всего, и сделайте первый шаг уже сегодня.
+      </p>
+      <div class="hero__actions">
+        <a href="nutrition.html" class="btn btn--primary">Питание</a>
+        <a href="fitness.html" class="btn btn--secondary">Активность</a>
+        <a href="philosophy.html" class="btn btn--secondary">Осознанность</a>
+        <a href="relationships.html" class="btn btn--secondary">Отношения</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__brand-name">🌿 Lightrun</div>
+          <p class="footer__brand-desc">
+            Бесплатный информационный ресурс о здоровом образе жизни. Питание, активность, осознанность и здоровые отношения — без регистрации и барьеров.
+          </p>
+        </div>
+        <div>
+          <div class="footer__col-title">Разделы</div>
+          <ul class="footer__links">
+            <li><a href="nutrition.html">Питание</a></li>
+            <li><a href="fitness.html">Активность</a></li>
+            <li><a href="philosophy.html">Осознанность</a></li>
+            <li><a href="relationships.html">Отношения</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer__col-title">Информация</div>
+          <ul class="footer__links">
+            <li><a href="#">О проекте</a></li>
+            <li><a href="#">Источники</a></li>
+            <li><a href="#">Контакты</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer__col-title">Правовая информация</div>
+          <ul class="footer__links">
+            <li><a href="#">Политика конфиденциальности</a></li>
+            <li><a href="#">Условия использования</a></li>
+            <li><a href="#">Дисклеймер</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 Lightrun. Информация на сайте не заменяет консультацию специалиста.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to top -->
+  <button class="scroll-top" aria-label="Наверх">↑</button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
